@@ -1,0 +1,15 @@
+# Ignorar basura del sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar Frontend (node_modules)
+MFA-Frontend/node_modules/
+MFA-Frontend/dist/
+MFA-Frontend/.env
+
+# Ignorar Backend (target y compilados)
+MFA-Backend/target/
+MFA-Backend/.mvn/
+MFA-Backend/mvnw
+MFA-Backend/mvnw.cmd
+MFA-Backend/**/*.class
